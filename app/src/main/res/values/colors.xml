@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_variant">#3700B3</color>
+    <color name="secondary">#03DAC6</color>
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+
+    <!-- Professional Palette -->
+    <color name="brand_primary">#2D31FA</color>
+    <color name="brand_secondary">#5D5FEF</color>
+    <color name="text_main">#1A1C1E</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="divider">#E9ECEF</color>
+
+    <!-- Chat Bubbles -->
+    <color name="chat_bg_out">#2D31FA</color>
+    <color name="chat_bg_in">#F1F3F5</color>
+    <color name="chat_text_out">#FFFFFF</color>
+    <color name="chat_text_in">#1A1C1E</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

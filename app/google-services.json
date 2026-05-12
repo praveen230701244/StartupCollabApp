@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "22144641615",
+    "project_id": "start-78c23",
+    "storage_bucket": "start-78c23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22144641615:android:c662dc74284ed8a7d0183a",
+        "android_client_info": {
+          "package_name": "com.example.startupcollabapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPNqNmCld3mdyrRQzE1aBjCZA4b0odfXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
